@@ -1,2 +1,21 @@
 # hybrid-rag-lab
-Hybrid RAG from scratch (no frameworks): chunking, BM25, dense embeddings, Reciprocal Rank Fusion (RRF), reranking &amp; automated Recall@k / MRR / faithfulness evals.
+
+Hybrid RAG built **from scratch in Python** (no LangChain, LlamaIndex, or vector DB wrappers).
+
+## Roadmap
+
+- [x] **Step 1 (`chunking.py`)** — Fixed-size vs overlapping vs heading-aware chunking
+- [ ] **Step 2 (`bm25.py`)** — Sparse lexical search (BM25) from scratch (`k1`, `b`, IDF)
+- [ ] **Step 3 (`vector_search.py`)** — Dense embeddings (Ollama `/api/embed`) + cosine similarity
+- [ ] **Step 4 (`fusion_rerank.py`)** — Reciprocal Rank Fusion (RRF) + lightweight LLM reranker
+- [ ] **Step 5 (`eval_rag.py`)** — Recall@k, MRR, grounded generation & faithfulness checks
+
+## Quickstart
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -e ".[dev]"
+pytest -v
+python -m hybrid_rag.chunking --save
+```

@@ -1,0 +1,245 @@
+{
+  "source": "sample_docs.md",
+  "stats": [
+    {
+      "strategy": "fixed",
+      "chunk_count": 10,
+      "min_chars": 56,
+      "avg_chars": 221.4,
+      "max_chars": 240,
+      "mid_word_splits": 9
+    },
+    {
+      "strategy": "recursive",
+      "chunk_count": 11,
+      "min_chars": 37,
+      "avg_chars": 187.2,
+      "max_chars": 240,
+      "mid_word_splits": 1
+    },
+    {
+      "strategy": "heading",
+      "chunk_count": 5,
+      "min_chars": 299,
+      "avg_chars": 361.8,
+      "max_chars": 404,
+      "mid_word_splits": 0
+    }
+  ],
+  "samples": {
+    "fixed": [
+      {
+        "chunk_id": "fixed-000",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "# Cloud Platform Engineering Handbook\n\n## Service SLOs and Error Budgets\nCheckout API operates under a 99.95% monthly SLO, allowing 21.6 minutes of downtime per 30-day window. Auth Gateway is Tier 0 with a 99.99% SLO (4.32 minutes allowed d",
+        "start_char": 0,
+        "end_char": 240
+      },
+      {
+        "chunk_id": "fixed-001",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "ith a 99.99% SLO (4.32 minutes allowed downtime). Billing Worker is Tier 2 with a 99.5% SLO (216 minutes allowed downtime). Teams must freeze non-critical feature releases whenever more than 80% of a service's monthly error budget is consum",
+        "start_char": 200,
+        "end_char": 440
+      },
+      {
+        "chunk_id": "fixed-002",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "service's monthly error budget is consumed.\n\n## Error Code Reference\nCode ERR-4092 indicates an upstream TLS certificate mismatch between the ingress gateway and payment proxy. Operators should verify certificate rotation logs in cert-manag",
+        "start_char": 400,
+        "end_char": 640
+      },
+      {
+        "chunk_id": "fixed-003",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "certificate rotation logs in cert-manager before restarting pods. Code ERR-5118 indicates Postgres connection pool exhaustion; scale read replicas or reduce max idle connections before increasing pool size.\n\n## Canary Rollouts and Safe Rol",
+        "start_char": 600,
+        "end_char": 840
+      },
+      {
+        "chunk_id": "fixed-004",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "l size.\n\n## Canary Rollouts and Safe Rollbacks\nEvery production deployment starts on a 5% canary slice for at least 15 minutes. Automated rollback triggers immediately if HTTP 5xx error rates exceed 1.5% or p99 latency doubles compared to b",
+        "start_char": 800,
+        "end_char": 1040
+      },
+      {
+        "chunk_id": "fixed-005",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": ".5% or p99 latency doubles compared to baseline. Engineers can also abort a release manually using the rollback runbook and restore the previous immutable container tag without rebuilding artifacts.\n\n## API Rate Limiting Tiers\nFree-tier acc",
+        "start_char": 1000,
+        "end_char": 1240
+      },
+      {
+        "chunk_id": "fixed-006",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "## API Rate Limiting Tiers\nFree-tier accounts are capped at 60 requests per minute with burst tolerance of 10 requests. Pro-tier accounts receive 600 requests per minute. Enterprise-tier limits are custom-negotiated per tenant contract and",
+        "start_char": 1200,
+        "end_char": 1440
+      },
+      {
+        "chunk_id": "fixed-007",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "stom-negotiated per tenant contract and enforced via distributed token buckets at the edge gateway.\n\n## Observability and Logging Standards\nAll production services must emit structured JSON logs containing trace_id, span_id, service_name, a",
+        "start_char": 1400,
+        "end_char": 1640
+      },
+      {
+        "chunk_id": "fixed-008",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "ining trace_id, span_id, service_name, and HTTP status code. Readiness probes must verify downstream dependencies like Postgres and Redis, while liveness probes must only check whether the process event loop is responsive to avoid cascading",
+        "start_char": 1600,
+        "end_char": 1840
+      },
+      {
+        "chunk_id": "fixed-009",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "nt loop is responsive to avoid cascading restart storms.",
+        "start_char": 1800,
+        "end_char": 1857
+      }
+    ],
+    "recursive": [
+      {
+        "chunk_id": "recursive-000",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "# Cloud Platform Engineering Handbook",
+        "start_char": 0,
+        "end_char": 37
+      },
+      {
+        "chunk_id": "recursive-001",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "## Service SLOs and Error Budgets Checkout API operates under a 99.95% monthly SLO, allowing 21.6 minutes of downtime per 30-day window. Auth Gateway is Tier 0 with a 99.99% SLO (4.32 minutes allowed downtime). Billing Worker is Tier 2 with",
+        "start_char": 39,
+        "end_char": 279
+      },
+      {
+        "chunk_id": "recursive-002",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "Billing Worker is Tier 2 with a 99.5% SLO (216 minutes allowed downtime). Teams must freeze non-critical feature releases whenever more than 80% of a service's monthly error budget is consumed.",
+        "start_char": 250,
+        "end_char": 443
+      },
+      {
+        "chunk_id": "recursive-003",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "## Error Code Reference Code ERR-4092 indicates an upstream TLS certificate mismatch between the ingress gateway and payment proxy. Operators should verify certificate rotation logs in cert-manager before restarting pods. Code ERR-5118",
+        "start_char": 250,
+        "end_char": 485
+      },
+      {
+        "chunk_id": "recursive-004",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "cert-manager before restarting pods. Code ERR-5118 indicates Postgres connection pool exhaustion; scale read replicas or reduce max idle connections before increasing pool size.",
+        "start_char": 630,
+        "end_char": 807
+      },
+      {
+        "chunk_id": "recursive-005",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "## Canary Rollouts and Safe Rollbacks Every production deployment starts on a 5% canary slice for at least 15 minutes. Automated rollback triggers immediately if HTTP 5xx error rates exceed 1.5% or p99 latency doubles compared to baseline.",
+        "start_char": 809,
+        "end_char": 1048
+      },
+      {
+        "chunk_id": "recursive-006",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "p99 latency doubles compared to baseline. Engineers can also abort a release manually using the rollback runbook and restore the previous immutable container tag without rebuilding artifacts.",
+        "start_char": 1007,
+        "end_char": 1198
+      },
+      {
+        "chunk_id": "recursive-007",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "## API Rate Limiting Tiers Free-tier accounts are capped at 60 requests per minute with burst tolerance of 10 requests. Pro-tier accounts receive 600 requests per minute. Enterprise-tier limits are custom-negotiated per tenant contract and",
+        "start_char": 1200,
+        "end_char": 1439
+      },
+      {
+        "chunk_id": "recursive-008",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "are custom-negotiated per tenant contract and enforced via distributed token buckets at the edge gateway.",
+        "start_char": 1394,
+        "end_char": 1499
+      },
+      {
+        "chunk_id": "recursive-009",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "## Observability and Logging Standards All production services must emit structured JSON logs containing trace_id, span_id, service_name, and HTTP status code. Readiness probes must verify downstream dependencies like Postgres and Redis,",
+        "start_char": 1501,
+        "end_char": 1738
+      },
+      {
+        "chunk_id": "recursive-010",
+        "source": "sample_docs.md",
+        "heading": null,
+        "text": "downstream dependencies like Postgres and Redis, while liveness probes must only check whether the process event loop is responsive to avoid cascading restart storms.",
+        "start_char": 1690,
+        "end_char": 1856
+      }
+    ],
+    "heading": [
+      {
+        "chunk_id": "heading-000",
+        "source": "sample_docs.md",
+        "heading": "Service SLOs and Error Budgets",
+        "text": "## Service SLOs and Error Budgets\nCheckout API operates under a 99.95% monthly SLO, allowing 21.6 minutes of downtime per 30-day window. Auth Gateway is Tier 0 with a 99.99% SLO (4.32 minutes allowed downtime). Billing Worker is Tier 2 with a 99.5% SLO (216 minutes allowed downtime). Teams must freeze non-critical feature releases whenever more than 80% of a service's monthly error budget is consumed.",
+        "start_char": 39,
+        "end_char": 445
+      },
+      {
+        "chunk_id": "heading-001",
+        "source": "sample_docs.md",
+        "heading": "Error Code Reference",
+        "text": "## Error Code Reference\nCode ERR-4092 indicates an upstream TLS certificate mismatch between the ingress gateway and payment proxy. Operators should verify certificate rotation logs in cert-manager before restarting pods. Code ERR-5118 indicates Postgres connection pool exhaustion; scale read replicas or reduce max idle connections before increasing pool size.",
+        "start_char": 445,
+        "end_char": 809
+      },
+      {
+        "chunk_id": "heading-002",
+        "source": "sample_docs.md",
+        "heading": "Canary Rollouts and Safe Rollbacks",
+        "text": "## Canary Rollouts and Safe Rollbacks\nEvery production deployment starts on a 5% canary slice for at least 15 minutes. Automated rollback triggers immediately if HTTP 5xx error rates exceed 1.5% or p99 latency doubles compared to baseline. Engineers can also abort a release manually using the rollback runbook and restore the previous immutable container tag without rebuilding artifacts.",
+        "start_char": 809,
+        "end_char": 1200
+      },
+      {
+        "chunk_id": "heading-003",
+        "source": "sample_docs.md",
+        "heading": "API Rate Limiting Tiers",
+        "text": "## API Rate Limiting Tiers\nFree-tier accounts are capped at 60 requests per minute with burst tolerance of 10 requests. Pro-tier accounts receive 600 requests per minute. Enterprise-tier limits are custom-negotiated per tenant contract and enforced via distributed token buckets at the edge gateway.",
+        "start_char": 1200,
+        "end_char": 1501
+      },
+      {
+        "chunk_id": "heading-004",
+        "source": "sample_docs.md",
+        "heading": "Observability and Logging Standards",
+        "text": "## Observability and Logging Standards\nAll production services must emit structured JSON logs containing trace_id, span_id, service_name, and HTTP status code. Readiness probes must verify downstream dependencies like Postgres and Redis, while liveness probes must only check whether the process event loop is responsive to avoid cascading restart storms.",
+        "start_char": 1501,
+        "end_char": 1857
+      }
+    ]
+  }
+}
