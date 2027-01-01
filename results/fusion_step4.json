@@ -1,0 +1,105 @@
+{
+  "embed_model": "nomic-embed-text",
+  "chat_model": "llama3.2:3b",
+  "rrf_k": 60,
+  "bm25_weight": 1.0,
+  "vector_weight": 1.0,
+  "queries": {
+    "ERR-4092 TLS mismatch": [
+      {
+        "rank": 1,
+        "chunk_id": "heading-001",
+        "heading": "Error Code Reference",
+        "rrf_score": 0.03279,
+        "bm25_rank": 1,
+        "vector_rank": 1,
+        "rerank_score": 0.0,
+        "snippet": "## Error Code Reference Code ERR-4092 indicates an upstream TLS certificate mismatch between the ingress gatew"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "heading-000",
+        "heading": "Service SLOs and Error Budgets",
+        "rrf_score": 0.03226,
+        "bm25_rank": 2,
+        "vector_rank": 2,
+        "rerank_score": 0.0,
+        "snippet": "## Service SLOs and Error Budgets Checkout API operates under a 99.95% monthly SLO, allowing 21.6 minutes of d"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "heading-002",
+        "heading": "Canary Rollouts and Safe Rollbacks",
+        "rrf_score": 0.03175,
+        "bm25_rank": 3,
+        "vector_rank": 3,
+        "rerank_score": 0.0,
+        "snippet": "## Canary Rollouts and Safe Rollbacks Every production deployment starts on a 5% canary slice for at least 15 "
+      }
+    ],
+    "checkout api downtime budget": [
+      {
+        "rank": 1,
+        "chunk_id": "heading-000",
+        "heading": "Service SLOs and Error Budgets",
+        "rrf_score": 0.03279,
+        "bm25_rank": 1,
+        "vector_rank": 1,
+        "rerank_score": 0.0,
+        "snippet": "## Service SLOs and Error Budgets Checkout API operates under a 99.95% monthly SLO, allowing 21.6 minutes of d"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "heading-003",
+        "heading": "API Rate Limiting Tiers",
+        "rrf_score": 0.03226,
+        "bm25_rank": 2,
+        "vector_rank": 2,
+        "rerank_score": 0.0,
+        "snippet": "## API Rate Limiting Tiers Free-tier accounts are capped at 60 requests per minute with burst tolerance of 10 "
+      },
+      {
+        "rank": 3,
+        "chunk_id": "heading-002",
+        "heading": "Canary Rollouts and Safe Rollbacks",
+        "rrf_score": 0.0315,
+        "bm25_rank": 4,
+        "vector_rank": 3,
+        "rerank_score": 0.0,
+        "snippet": "## Canary Rollouts and Safe Rollbacks Every production deployment starts on a 5% canary slice for at least 15 "
+      }
+    ],
+    "how do we undo a bad release": [
+      {
+        "rank": 1,
+        "chunk_id": "heading-002",
+        "heading": "Canary Rollouts and Safe Rollbacks",
+        "rrf_score": 0.03279,
+        "bm25_rank": 1,
+        "vector_rank": 1,
+        "rerank_score": 0.0,
+        "snippet": "## Canary Rollouts and Safe Rollbacks Every production deployment starts on a 5% canary slice for at least 15 "
+      },
+      {
+        "rank": 2,
+        "chunk_id": "heading-000",
+        "heading": "Service SLOs and Error Budgets",
+        "rrf_score": 0.032,
+        "bm25_rank": 2,
+        "vector_rank": 3,
+        "rerank_score": 0.0,
+        "snippet": "## Service SLOs and Error Budgets Checkout API operates under a 99.95% monthly SLO, allowing 21.6 minutes of d"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "heading-001",
+        "heading": "Error Code Reference",
+        "rrf_score": 0.032,
+        "bm25_rank": 3,
+        "vector_rank": 2,
+        "rerank_score": 0.0,
+        "snippet": "## Error Code Reference Code ERR-4092 indicates an upstream TLS certificate mismatch between the ingress gatew"
+      }
+    ]
+  }
+}
