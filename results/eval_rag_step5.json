@@ -1,0 +1,69 @@
+{
+  "embed_model": "nomic-embed-text",
+  "chat_model": "llama3.2:3b",
+  "k": 3,
+  "retrieval_metrics": [
+    {
+      "retriever": "bm25",
+      "k": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "vector",
+      "k": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "hybrid_rrf",
+      "k": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0
+    }
+  ],
+  "answer_evals": [
+    {
+      "question": "What does error code ERR-4092 mean?",
+      "top_heading": "Error Code Reference",
+      "answer": "Code ERR-4092 indicates an upstream TLS certificate mismatch between the ingress gateway and payment proxy.",
+      "contains_expected": true,
+      "faithful": true,
+      "faithfulness_reason": "The answer's facts appear in the context."
+    },
+    {
+      "question": "How many minutes of monthly downtime is Checkout API allowed?",
+      "top_heading": "Service SLOs and Error Budgets",
+      "answer": "Checkout API is allowed 21.6 minutes of downtime per 30-day window.",
+      "contains_expected": true,
+      "faithful": true,
+      "faithfulness_reason": "The answer's facts appear in the context."
+    },
+    {
+      "question": "How do we undo a bad production deployment safely?",
+      "top_heading": "Canary Rollouts and Safe Rollbacks",
+      "answer": "To undo a bad production deployment safely, you can manually abort the release using the rollback runbook and restore the previous immutable container tag without rebuilding artifacts.",
+      "contains_expected": true,
+      "faithful": true,
+      "faithfulness_reason": "The answer's facts appear in the context."
+    },
+    {
+      "question": "What is the request cap for free-tier API users?",
+      "top_heading": "API Rate Limiting Tiers",
+      "answer": "Free-tier accounts are capped at 60 requests per minute.",
+      "contains_expected": true,
+      "faithful": true,
+      "faithfulness_reason": "The answer's facts appear in the context."
+    },
+    {
+      "question": "What should a readiness probe check vs a liveness probe?",
+      "top_heading": "Observability and Logging Standards",
+      "answer": "A readiness probe should verify downstream dependencies like Postgres and Redis, while a liveness probe should only check whether the process event loop is responsive.",
+      "contains_expected": true,
+      "faithful": true,
+      "faithfulness_reason": "The answer's facts appear in the context."
+    }
+  ],
+  "answer_accuracy": 1.0,
+  "faithfulness_rate": 1.0
+}
